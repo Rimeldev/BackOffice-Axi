@@ -1,0 +1,30 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+/* Personnalisation du thème */
+@theme {
+  /* Couleurs */
+  --color-gold: #E8B51E;
+  --color-black: #000000;
+
+
+  /* Dégradé VERTICAL (jaune en bas) - 180deg */
+  --background-image-menu-gradient: linear-gradient(170deg, #000000 50%, #E8B51E 100%);
+
+  /* Dégradé HORIZONTAL (jaune à gauche) - 90deg */
+  --background-image-menu-gradient-horizontal: linear-gradient(90deg, #000000 44%, #E8B51E 100%);
+
+  /* Polices */
+  --font-sans: Poppins, sans-serif;
+  --font-poppins: Poppins, sans-serif;
+  --font-inter: Inter, sans-serif;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-fadeIn {
+  animation: fadeIn 0.6s ease-out;
+}
+
